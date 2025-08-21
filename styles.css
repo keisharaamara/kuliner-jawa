@@ -1,0 +1,53 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdf8f3;
+  color: #3e2f1c;
+}
+header {
+  background: linear-gradient(to right, #c49b63, #8b5e34);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+nav button {
+  margin: 0.3rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #8b5e34;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.page { padding: 1rem; }
+.hidden { display: none; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #fff8ee;
+  text-align: center;
+}
+button.add {
+  background: #c49b63;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+footer {
+  background: #8b5e34;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}

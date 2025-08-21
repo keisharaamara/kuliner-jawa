@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keraton Jateng Kuliner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Keraton Jateng – Kuliner Jawa Tengah</h1>
+    <nav>
+      <button onclick="showPage('menu')">Menu</button>
+      <button onclick="showPage('cart')">Keranjang</button>
+      <button onclick="showPage('checkout')">Checkout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu" class="page">
+      <h2>Menu Makanan</h2>
+      <div class="grid" id="menuList"></div>
+    </section>
+
+    <section id="cart" class="page hidden">
+      <h2>Keranjang Belanja</h2>
+      <div id="cartItems"></div>
+      <p id="cartTotal"></p>
+    </section>
+
+    <section id="checkout" class="page hidden">
+      <h2>Checkout</h2>
+      <form id="checkoutForm">
+        <label>Nama: <input type="text" id="custName" required /></label><br/>
+        <label>No HP: <input type="text" id="custPhone" required /></label><br/>
+        <label>Alamat: <textarea id="custAddress" required></textarea></label><br/>
+        <button type="submit">Kirim ke WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <audio id="gamelan" loop>
+      <source src="gamelan.mp3" type="audio/mpeg" />
+      Browser anda tidak mendukung audio.
+    </audio>
+    <button onclick="toggleMusic()">🎵 Play/Pause Gamelan</button>
+    <p>&copy; 2025 Keraton Jateng</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
